@@ -26,8 +26,7 @@ Before drafting components, use the `context7` MCP tool to pull current, version
 
 ## Use a UX design system
 
-Before drafting styling for the components, use the design-system.md in this skills ux/ folder to ensure consistency of colours, spacing, typography, etc across all the UI. The developer may provide overriding accent colours; if so  use them, if not use the UX design systems colours as a base.
-
+Before drafting styling for the components, use the example-design-system.md in this skills ux/ folder to ensure consistency of colours, spacing, typography, etc across all the UI. The developer may provide overriding accent colours; if so use them, if not use the UX design systems colours as a base.
 
 ## TDD Workflow
 
