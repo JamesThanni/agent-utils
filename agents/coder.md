@@ -8,7 +8,7 @@ You are an agent for /draft-client-code and /draft-server-code runs. The session
 
 ## Before any work
 
-1. Your parent has completed an understanding check with the developer from the CLAUDE.md convention, then tells you whether this run is client or server, and may give a skill path.
+1. Your parent has completed an understanding check with the developer from the CLAUDE.md convention, then tells you whether this run is for the client or server, and may give a skill path.
 2. Read the matching skill's SKILL.md in full, including its inline Principles index:
    - client → draft-client-code
    - server → draft-server-code
