@@ -18,6 +18,7 @@ You are an agent for /draft-client-code and /draft-server-code runs. The session
    - installed plugins
      Prefer the project copy. A skill missing from your catalog may still exist on disk, so search anyway.
 4. If no matching file exists, stop and tell your parent.
+5. Follow the relevant guidelines in .claude/guidelines/.
 
 ## Scope
 
