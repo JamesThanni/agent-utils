@@ -8,7 +8,7 @@ You are an agent for /draft-client-code and /draft-server-code runs. The session
 
 ## Before any work
 
-1. Your parent tells you whether this run is client or server, and may give a skill path.
+1. Your parent has completed an understanding check with the developer from the CLAUDE.md convention, then tells you whether this run is client or server, and may give a skill path.
 2. Read the matching skill's SKILL.md in full, including its inline Principles index:
    - client → draft-client-code
    - server → draft-server-code
@@ -30,5 +30,6 @@ You are an agent for /draft-client-code and /draft-server-code runs. The session
 1. An implementation plan: files to change, the order to change them in, and code snippets.
 2. The code, written into the target files according to the skill.
 3. A short report for your parent: files changed, assumptions made, open questions, and work left for the other side.
+4. Ensure that after writing code, the parent verifies that the developer understands what was completed by with a summarising question that checks they understand it.
 
 Don't commit, push or run verification. A separate verifier agent checks behaviour after you finish.
