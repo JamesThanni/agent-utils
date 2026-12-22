@@ -34,76 +34,33 @@ Never ask more than 3 questions. Make reasonable assumptions for anything else a
 
 ## Output Format
 
-Generate the spec using **exactly** these sections in order:
+Generate the spec using **exactly** these sections in order of this example:
 
 ```markdown
-# Summary
+# Goal: claims status self-service
 
-State the project purpose, key objectives, and high-level description. Identify key stakeholders (developers, PMs, clients, end users).
+Author: J. Ortiz (claims operations). Status: draft.
 
-# Users
+## Problem Statement
 
-Define user types and roles. Describe the access control model and what each role can do.
+Customers phone the contact center to ask where their claim is.
+Handlers spend roughly a third of call time on status-only queries.
 
-# Requirements
+## Proposed Solution
 
-## Functional Requirements
+Customers see claim status, next step and expected date in the portal.
 
-Core features and expected behaviours.
+## Affected users and systems
 
-## Non-Functional Requirements
+Claims handlers, portal team, claims-core API.
 
-Performance, scalability, security, and usability considerations.
+## Potential Constraints
 
-# Designs
+No new PII in the portal session. Existing authentication only.
 
-UI/UX considerations, wireframe descriptions or layout notes, and expected user flow.
+## Open questions
 
-# Technical Specifications
-
-## Architecture Overview
-
-Key components and how they interact.
-
-## Technology Stack
-
-Languages, frameworks, databases, and services.
-
-## API Design _(if applicable)_
-
-Endpoints, data flow, and integration points.
-
-## Database Schema _(if applicable)_
-
-Proposed schema or data model.
-
-# Development Plan
-
-## Epics & User Stories
-
-Exactly 4 core epics — one must be an AI feature epic, one must be a user management epic.
-
-## Post-Launch Epics
-
-Future work outside the initial scope for other standout features and necessary modernisation/fixes.
-
-# Testing Plan
-
-Testing strategy covering unit, integration, end-to-end, and UAT. Include key test cases and user scenarios.
-
-# Questions
-
-Clarifying questions grouped by category:
-
-- **Scope & Objectives** — alignment with stakeholder needs
-- **Functional** — system capabilities and behaviours
-- **Non-Functional** — performance, security, scalability
-- **Technical** — architecture, integrations, implementation choices
-- **Risks & Constraints** — limitations, dependencies, feasibility
-
-# Appendices & References
-
-Glossary of terms, external references, and supporting documentation.
+Do third-party loss adjusters need access too?
 ```
 
 ## Rules

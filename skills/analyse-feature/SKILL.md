@@ -20,7 +20,7 @@ If the epic is genuinely too ambiguous to produce meaningful tickets, ask up to 
 ## Output Format
 
 ```
-## Epic: <Epic Name>
+## Epic N: <Epic Name>
 
 **Goal:** <One sentence describing the epic's purpose and success condition.>
 
@@ -40,6 +40,10 @@ As a [role], I want to [action] so that [outcome].
 - AC6: ...
 - AC7: ...
 - AC8: ...
+
+**Files that change:**
+abc/efg/hij/klm.tsx (new), /routes/xyz.py (modify),
+/tests/mno.py (delete)... (etc)
 
 [OPTIONAL SECTIONS — included inline when thresholds are met]
 
